@@ -1,0 +1,15 @@
+CREATE DATABASE db_kampus;
+USE db_kampus;
+
+CREATE TABLE mahasiswa (
+    nim   VARCHAR(20) PRIMARY KEY,
+    nama  VARCHAR(100) NOT NULL,
+    prodi VARCHAR(100) NOT NULL
+) ENGINE=InnoDB;
+
+CREATE TABLE log_aktivitas (
+    id    INT AUTO_INCREMENT PRIMARY KEY,
+    aksi  VARCHAR(10) NOT NULL,
+    nim   VARCHAR(20) NOT NULL,
+    waktu TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
